@@ -3,9 +3,9 @@
 Extra offline map files for the Roadsight Android app (a personal GPS app built on OsmAnd). The app downloads
 them itself from this repo's releases. They fill gaps in OpenStreetMap: businesses, house numbers and buildings.
 
-States: Michigan (release `michigan-2026-12`), plus Ohio, Indiana, Wisconsin, Illinois and Minnesota
-(release `extras-2026-12`). Each state has a `<state>-extras.json` file that lists every file's size and SHA-256
-checksum; the latest release carries all of them.
+States: all 48 states of the continental US plus Washington, DC (Michigan in release `michigan-2026-12`, the rest
+in `extras-2026-12`). Each state has a `<state>-extras.json` file that lists every file's size and SHA-256
+checksum, and `states.json` lists every state the app offers; the latest release carries all of them.
 
 | File | What it is | Source | License |
 |---|---|---|---|
@@ -16,7 +16,7 @@ checksum; the latest release carries all of them.
 
 The other states use the same files with their own name (`Roadsight_ohio_places.obf`,
 `Roadsight_ohio_place_icons_close.obf`, `Roadsight_ohio_addresses.obf`, `Roadsight_ohio_buildings.obf`, ...).
-Their building outlines are trimmed to the state's border (US Census cartographic boundary, public domain).
+Big states' building outlines come in several files (`Roadsight_texas_buildings_2.obf`). Their building outlines are trimmed to the state's border (US Census cartographic boundary, public domain).
 
 ## Credits
 
